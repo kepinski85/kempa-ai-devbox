@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  kempa-ai:
+    image: python:3.11
+    container_name: kempa-ai
+    volumes:
+      - ./:/app
+    working_dir: /app
+    env_file:
+      - .env
+    command: sleep infinity
